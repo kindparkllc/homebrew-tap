@@ -1,6 +1,6 @@
 cask "awesome-copy-beta" do
-  version "8.1b5,419"
-  sha256 "9529e975fdc1d7f73ea0f3666f3bad0f451ddcf85f8fe56c6806ccb1ceca6638"
+  version "8.1b6,420"
+  sha256 "2c43f6209d5e1cbb4912eb120ec1e661bc63c7a33a281357095c051f0aa3d9bc"
 
   url "https://github.com/kindparkllc/Awesome-Copy/releases/download/Beta/AwesomeCopy-#{version.before_comma}-#{version.after_comma}.dmg"
   name "Awesome Copy"
